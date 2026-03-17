@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kronometre</title>
+</head>
+<body>
+  <h1>Kronometre</h1>
+  <div id="display">00:00:00</div>
+  <button onclick="start()">Başlat</button>
+  <button onclick="stop()">Durdur</button>
+  <button onclick="reset()">Sıfırla</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<button onclick="lap()">Tur</button>
+<div id="laps"></div>
+<button onclick="checkSystemClock()">Saat Farkını Kontrol Et</button>
+<div id="clockDiff"></div>
